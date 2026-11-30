@@ -1,0 +1,1 @@
+Back up your repository. Replace the seven included web files, merging any custom changes. Keep config.js and database unchanged. Requires the prior 200-lesson and exam SQL migrations. Redeploy and close all open PyKids windows before reopening. Verify 200 lessons and 40 exams. No live deployment tested.
