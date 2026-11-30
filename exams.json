@@ -1,0 +1,842 @@
+[
+  {
+    "id": 1,
+    "after": 5,
+    "questions": [
+      {
+        "en": "Print Moon.",
+        "fr": "Affiche Moon.",
+        "expected": "Moon"
+      },
+      {
+        "en": "Print Sun.",
+        "fr": "Affiche Sun.",
+        "expected": "Sun"
+      },
+      {
+        "en": "Print Cloud.",
+        "fr": "Affiche Cloud.",
+        "expected": "Cloud"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "after": 10,
+    "questions": [
+      {
+        "en": "Calculate and print 15 times 2 plus 7.",
+        "fr": "Calcule et affiche 15 fois 2 plus 7.",
+        "expected": "37"
+      },
+      {
+        "en": "Calculate and print 16 times 3 plus 7.",
+        "fr": "Calcule et affiche 16 fois 3 plus 7.",
+        "expected": "55"
+      },
+      {
+        "en": "Calculate and print 17 times 4 plus 7.",
+        "fr": "Calcule et affiche 17 fois 4 plus 7.",
+        "expected": "75"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "after": 15,
+    "questions": [
+      {
+        "en": "Calculate and print 18 times 2 plus 7.",
+        "fr": "Calcule et affiche 18 fois 2 plus 7.",
+        "expected": "43"
+      },
+      {
+        "en": "Calculate and print 19 times 3 plus 7.",
+        "fr": "Calcule et affiche 19 fois 3 plus 7.",
+        "expected": "64"
+      },
+      {
+        "en": "Calculate and print 20 times 4 plus 7.",
+        "fr": "Calcule et affiche 20 fois 4 plus 7.",
+        "expected": "87"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "after": 20,
+    "questions": [
+      {
+        "en": "Store \"Luna\" in a variable and print it followed by 4 exclamation marks.",
+        "fr": "Stocke « Luna » dans une variable et affiche-la suivie de 4 points d’exclamation.",
+        "expected": "Luna!!!!"
+      },
+      {
+        "en": "Store \"Luna\" in a variable and print it followed by 5 exclamation marks.",
+        "fr": "Stocke « Luna » dans une variable et affiche-la suivie de 5 points d’exclamation.",
+        "expected": "Luna!!!!!"
+      },
+      {
+        "en": "Store \"Luna\" in a variable and print it followed by 6 exclamation marks.",
+        "fr": "Stocke « Luna » dans une variable et affiche-la suivie de 6 points d’exclamation.",
+        "expected": "Luna!!!!!!"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "after": 25,
+    "questions": [
+      {
+        "en": "Print 6 plus signs on separate lines.",
+        "fr": "Affiche 6 signes plus sur des lignes séparées.",
+        "expected": "+\n+\n+\n+\n+\n+"
+      },
+      {
+        "en": "Print 7 plus signs on separate lines.",
+        "fr": "Affiche 7 signes plus sur des lignes séparées.",
+        "expected": "+\n+\n+\n+\n+\n+\n+"
+      },
+      {
+        "en": "Print 8 plus signs on separate lines.",
+        "fr": "Affiche 8 signes plus sur des lignes séparées.",
+        "expected": "+\n+\n+\n+\n+\n+\n+\n+"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "after": 30,
+    "questions": [
+      {
+        "en": "Use a loop to print the first 13 positive integers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 13 premiers entiers positifs, un par ligne.",
+        "expected": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13"
+      },
+      {
+        "en": "Use a loop to print the first 14 positive integers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 14 premiers entiers positifs, un par ligne.",
+        "expected": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14"
+      },
+      {
+        "en": "Use a loop to print the first 15 positive integers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 15 premiers entiers positifs, un par ligne.",
+        "expected": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "after": 35,
+    "questions": [
+      {
+        "en": "If 3 is at least 5, print Win; otherwise print Try.",
+        "fr": "Si 3 est supérieur ou égal à 5, affiche Win ; sinon affiche Try.",
+        "expected": "Try"
+      },
+      {
+        "en": "If 4 is at least 5, print Win; otherwise print Try.",
+        "fr": "Si 4 est supérieur ou égal à 5, affiche Win ; sinon affiche Try.",
+        "expected": "Try"
+      },
+      {
+        "en": "If 5 is at least 5, print Win; otherwise print Try.",
+        "fr": "Si 5 est supérieur ou égal à 5, affiche Win ; sinon affiche Try.",
+        "expected": "Win"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "after": 40,
+    "questions": [
+      {
+        "en": "Create a list of 33, 2 and 8. Print its sum.",
+        "fr": "Crée une liste de 33, 2 et 8. Affiche sa somme.",
+        "expected": "43"
+      },
+      {
+        "en": "Create a list of 34, 3 and 8. Print its sum.",
+        "fr": "Crée une liste de 34, 3 et 8. Affiche sa somme.",
+        "expected": "45"
+      },
+      {
+        "en": "Create a list of 35, 4 and 8. Print its sum.",
+        "fr": "Crée une liste de 35, 4 et 8. Affiche sa somme.",
+        "expected": "47"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "after": 45,
+    "questions": [
+      {
+        "en": "Define a function that doubles a number. Call it with 36 and print the result.",
+        "fr": "Définis une fonction qui double un nombre. Appelle-la avec 36 et affiche le résultat.",
+        "expected": "72"
+      },
+      {
+        "en": "Define a function that doubles a number. Call it with 37 and print the result.",
+        "fr": "Définis une fonction qui double un nombre. Appelle-la avec 37 et affiche le résultat.",
+        "expected": "74"
+      },
+      {
+        "en": "Define a function that doubles a number. Call it with 38 and print the result.",
+        "fr": "Définis une fonction qui double un nombre. Appelle-la avec 38 et affiche le résultat.",
+        "expected": "76"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "after": 50,
+    "questions": [
+      {
+        "en": "Draw a triangle of 6 rows using +, starting with one and adding one per row.",
+        "fr": "Dessine un triangle de 6 lignes avec +, en commençant par un et en ajoutant un par ligne.",
+        "expected": "+\n++\n+++\n++++\n+++++\n++++++"
+      },
+      {
+        "en": "Draw a triangle of 7 rows using +, starting with one and adding one per row.",
+        "fr": "Dessine un triangle de 7 lignes avec +, en commençant par un et en ajoutant un par ligne.",
+        "expected": "+\n++\n+++\n++++\n+++++\n++++++\n+++++++"
+      },
+      {
+        "en": "Draw a triangle of 8 rows using +, starting with one and adding one per row.",
+        "fr": "Dessine un triangle de 8 lignes avec +, en commençant par un et en ajoutant un par ligne.",
+        "expected": "+\n++\n+++\n++++\n+++++\n++++++\n+++++++\n++++++++"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "after": 55,
+    "questions": [
+      {
+        "en": "Print 14 plus signs on one line.",
+        "fr": "Affiche 14 signes plus sur une ligne.",
+        "expected": "++++++++++++++"
+      },
+      {
+        "en": "Print 15 plus signs on one line.",
+        "fr": "Affiche 15 signes plus sur une ligne.",
+        "expected": "+++++++++++++++"
+      },
+      {
+        "en": "Print 16 plus signs on one line.",
+        "fr": "Affiche 16 signes plus sur une ligne.",
+        "expected": "++++++++++++++++"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "after": 60,
+    "questions": [
+      {
+        "en": "Print 15 plus signs on one line.",
+        "fr": "Affiche 15 signes plus sur une ligne.",
+        "expected": "+++++++++++++++"
+      },
+      {
+        "en": "Print 16 plus signs on one line.",
+        "fr": "Affiche 16 signes plus sur une ligne.",
+        "expected": "++++++++++++++++"
+      },
+      {
+        "en": "Print 17 plus signs on one line.",
+        "fr": "Affiche 17 signes plus sur une ligne.",
+        "expected": "+++++++++++++++++"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "after": 65,
+    "questions": [
+      {
+        "en": "Calculate and print 48 times 2 plus 7.",
+        "fr": "Calcule et affiche 48 fois 2 plus 7.",
+        "expected": "103"
+      },
+      {
+        "en": "Calculate and print 49 times 3 plus 7.",
+        "fr": "Calcule et affiche 49 fois 3 plus 7.",
+        "expected": "154"
+      },
+      {
+        "en": "Calculate and print 50 times 4 plus 7.",
+        "fr": "Calcule et affiche 50 fois 4 plus 7.",
+        "expected": "207"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "after": 70,
+    "questions": [
+      {
+        "en": "Calculate and print 51 times 2 plus 7.",
+        "fr": "Calcule et affiche 51 fois 2 plus 7.",
+        "expected": "109"
+      },
+      {
+        "en": "Calculate and print 52 times 3 plus 7.",
+        "fr": "Calcule et affiche 52 fois 3 plus 7.",
+        "expected": "163"
+      },
+      {
+        "en": "Calculate and print 53 times 4 plus 7.",
+        "fr": "Calcule et affiche 53 fois 4 plus 7.",
+        "expected": "219"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "after": 75,
+    "questions": [
+      {
+        "en": "Store \"Luna\" in a variable and print it followed by 4 exclamation marks.",
+        "fr": "Stocke « Luna » dans une variable et affiche-la suivie de 4 points d’exclamation.",
+        "expected": "Luna!!!!"
+      },
+      {
+        "en": "Store \"Luna\" in a variable and print it followed by 5 exclamation marks.",
+        "fr": "Stocke « Luna » dans une variable et affiche-la suivie de 5 points d’exclamation.",
+        "expected": "Luna!!!!!"
+      },
+      {
+        "en": "Store \"Luna\" in a variable and print it followed by 6 exclamation marks.",
+        "fr": "Stocke « Luna » dans une variable et affiche-la suivie de 6 points d’exclamation.",
+        "expected": "Luna!!!!!!"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "after": 80,
+    "questions": [
+      {
+        "en": "Store \"Luna\" in a variable and print it followed by 4 exclamation marks.",
+        "fr": "Stocke « Luna » dans une variable et affiche-la suivie de 4 points d’exclamation.",
+        "expected": "Luna!!!!"
+      },
+      {
+        "en": "Store \"Luna\" in a variable and print it followed by 5 exclamation marks.",
+        "fr": "Stocke « Luna » dans une variable et affiche-la suivie de 5 points d’exclamation.",
+        "expected": "Luna!!!!!"
+      },
+      {
+        "en": "Store \"Luna\" in a variable and print it followed by 6 exclamation marks.",
+        "fr": "Stocke « Luna » dans une variable et affiche-la suivie de 6 points d’exclamation.",
+        "expected": "Luna!!!!!!"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "after": 85,
+    "questions": [
+      {
+        "en": "Use a loop to print the first 12 positive even numbers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 12 premiers nombres pairs positifs, un par ligne.",
+        "expected": "2\n4\n6\n8\n10\n12\n14\n16\n18\n20\n22\n24"
+      },
+      {
+        "en": "Use a loop to print the first 13 positive even numbers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 13 premiers nombres pairs positifs, un par ligne.",
+        "expected": "2\n4\n6\n8\n10\n12\n14\n16\n18\n20\n22\n24\n26"
+      },
+      {
+        "en": "Use a loop to print the first 14 positive even numbers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 14 premiers nombres pairs positifs, un par ligne.",
+        "expected": "2\n4\n6\n8\n10\n12\n14\n16\n18\n20\n22\n24\n26\n28"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "after": 90,
+    "questions": [
+      {
+        "en": "Use a loop to print the first 13 positive even numbers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 13 premiers nombres pairs positifs, un par ligne.",
+        "expected": "2\n4\n6\n8\n10\n12\n14\n16\n18\n20\n22\n24\n26"
+      },
+      {
+        "en": "Use a loop to print the first 14 positive even numbers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 14 premiers nombres pairs positifs, un par ligne.",
+        "expected": "2\n4\n6\n8\n10\n12\n14\n16\n18\n20\n22\n24\n26\n28"
+      },
+      {
+        "en": "Use a loop to print the first 15 positive even numbers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 15 premiers nombres pairs positifs, un par ligne.",
+        "expected": "2\n4\n6\n8\n10\n12\n14\n16\n18\n20\n22\n24\n26\n28\n30"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "after": 95,
+    "questions": [
+      {
+        "en": "If 3 is at least 5, print Win; otherwise print Try.",
+        "fr": "Si 3 est supérieur ou égal à 5, affiche Win ; sinon affiche Try.",
+        "expected": "Try"
+      },
+      {
+        "en": "If 4 is at least 5, print Win; otherwise print Try.",
+        "fr": "Si 4 est supérieur ou égal à 5, affiche Win ; sinon affiche Try.",
+        "expected": "Try"
+      },
+      {
+        "en": "If 5 is at least 5, print Win; otherwise print Try.",
+        "fr": "Si 5 est supérieur ou égal à 5, affiche Win ; sinon affiche Try.",
+        "expected": "Win"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "after": 100,
+    "questions": [
+      {
+        "en": "If 4 is at least 5, print Win; otherwise print Try.",
+        "fr": "Si 4 est supérieur ou égal à 5, affiche Win ; sinon affiche Try.",
+        "expected": "Try"
+      },
+      {
+        "en": "If 5 is at least 5, print Win; otherwise print Try.",
+        "fr": "Si 5 est supérieur ou égal à 5, affiche Win ; sinon affiche Try.",
+        "expected": "Win"
+      },
+      {
+        "en": "If 6 is at least 5, print Win; otherwise print Try.",
+        "fr": "Si 6 est supérieur ou égal à 5, affiche Win ; sinon affiche Try.",
+        "expected": "Win"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "after": 105,
+    "questions": [
+      {
+        "en": "Create a list of 72, 2 and 8. Print its sum.",
+        "fr": "Crée une liste de 72, 2 et 8. Affiche sa somme.",
+        "expected": "82"
+      },
+      {
+        "en": "Create a list of 73, 3 and 8. Print its sum.",
+        "fr": "Crée une liste de 73, 3 et 8. Affiche sa somme.",
+        "expected": "84"
+      },
+      {
+        "en": "Create a list of 74, 4 and 8. Print its sum.",
+        "fr": "Crée une liste de 74, 4 et 8. Affiche sa somme.",
+        "expected": "86"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "after": 110,
+    "questions": [
+      {
+        "en": "Create a list of 75, 2 and 8. Print its sum.",
+        "fr": "Crée une liste de 75, 2 et 8. Affiche sa somme.",
+        "expected": "85"
+      },
+      {
+        "en": "Create a list of 76, 3 and 8. Print its sum.",
+        "fr": "Crée une liste de 76, 3 et 8. Affiche sa somme.",
+        "expected": "87"
+      },
+      {
+        "en": "Create a list of 77, 4 and 8. Print its sum.",
+        "fr": "Crée une liste de 77, 4 et 8. Affiche sa somme.",
+        "expected": "89"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "after": 115,
+    "questions": [
+      {
+        "en": "Create a dictionary with cats: 78 and dogs: 2. Print the cat count.",
+        "fr": "Crée un dictionnaire avec cats : 78 et dogs : 2. Affiche le nombre de chats.",
+        "expected": "78"
+      },
+      {
+        "en": "Create a dictionary with cats: 79 and dogs: 3. Print the cat count.",
+        "fr": "Crée un dictionnaire avec cats : 79 et dogs : 3. Affiche le nombre de chats.",
+        "expected": "79"
+      },
+      {
+        "en": "Create a dictionary with cats: 80 and dogs: 4. Print the cat count.",
+        "fr": "Crée un dictionnaire avec cats : 80 et dogs : 4. Affiche le nombre de chats.",
+        "expected": "80"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "after": 120,
+    "questions": [
+      {
+        "en": "Create a dictionary with cats: 81 and dogs: 2. Print the cat count.",
+        "fr": "Crée un dictionnaire avec cats : 81 et dogs : 2. Affiche le nombre de chats.",
+        "expected": "81"
+      },
+      {
+        "en": "Create a dictionary with cats: 82 and dogs: 3. Print the cat count.",
+        "fr": "Crée un dictionnaire avec cats : 82 et dogs : 3. Affiche le nombre de chats.",
+        "expected": "82"
+      },
+      {
+        "en": "Create a dictionary with cats: 83 and dogs: 4. Print the cat count.",
+        "fr": "Crée un dictionnaire avec cats : 83 et dogs : 4. Affiche le nombre de chats.",
+        "expected": "83"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "after": 125,
+    "questions": [
+      {
+        "en": "Define a function that doubles a number. Call it with 84 and print the result.",
+        "fr": "Définis une fonction qui double un nombre. Appelle-la avec 84 et affiche le résultat.",
+        "expected": "168"
+      },
+      {
+        "en": "Define a function that doubles a number. Call it with 85 and print the result.",
+        "fr": "Définis une fonction qui double un nombre. Appelle-la avec 85 et affiche le résultat.",
+        "expected": "170"
+      },
+      {
+        "en": "Define a function that doubles a number. Call it with 86 and print the result.",
+        "fr": "Définis une fonction qui double un nombre. Appelle-la avec 86 et affiche le résultat.",
+        "expected": "172"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "after": 130,
+    "questions": [
+      {
+        "en": "Define a function that doubles a number. Call it with 87 and print the result.",
+        "fr": "Définis une fonction qui double un nombre. Appelle-la avec 87 et affiche le résultat.",
+        "expected": "174"
+      },
+      {
+        "en": "Define a function that doubles a number. Call it with 88 and print the result.",
+        "fr": "Définis une fonction qui double un nombre. Appelle-la avec 88 et affiche le résultat.",
+        "expected": "176"
+      },
+      {
+        "en": "Define a function that doubles a number. Call it with 89 and print the result.",
+        "fr": "Définis une fonction qui double un nombre. Appelle-la avec 89 et affiche le résultat.",
+        "expected": "178"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "after": 135,
+    "questions": [
+      {
+        "en": "Use a loop to print the first 14 positive integers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 14 premiers entiers positifs, un par ligne.",
+        "expected": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14"
+      },
+      {
+        "en": "Use a loop to print the first 15 positive integers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 15 premiers entiers positifs, un par ligne.",
+        "expected": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15"
+      },
+      {
+        "en": "Use a loop to print the first 16 positive integers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 16 premiers entiers positifs, un par ligne.",
+        "expected": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "after": 140,
+    "questions": [
+      {
+        "en": "Use a loop to print the first 15 positive integers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 15 premiers entiers positifs, un par ligne.",
+        "expected": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15"
+      },
+      {
+        "en": "Use a loop to print the first 16 positive integers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 16 premiers entiers positifs, un par ligne.",
+        "expected": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16"
+      },
+      {
+        "en": "Use a loop to print the first 17 positive integers, one per line.",
+        "fr": "Utilise une boucle pour afficher les 17 premiers entiers positifs, un par ligne.",
+        "expected": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "after": 145,
+    "questions": [
+      {
+        "en": "Draw a triangle of 5 rows using +, starting with one and adding one per row.",
+        "fr": "Dessine un triangle de 5 lignes avec +, en commençant par un et en ajoutant un par ligne.",
+        "expected": "+\n++\n+++\n++++\n+++++"
+      },
+      {
+        "en": "Draw a triangle of 6 rows using +, starting with one and adding one per row.",
+        "fr": "Dessine un triangle de 6 lignes avec +, en commençant par un et en ajoutant un par ligne.",
+        "expected": "+\n++\n+++\n++++\n+++++\n++++++"
+      },
+      {
+        "en": "Draw a triangle of 7 rows using +, starting with one and adding one per row.",
+        "fr": "Dessine un triangle de 7 lignes avec +, en commençant par un et en ajoutant un par ligne.",
+        "expected": "+\n++\n+++\n++++\n+++++\n++++++\n+++++++"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "after": 150,
+    "questions": [
+      {
+        "en": "Draw a triangle of 6 rows using +, starting with one and adding one per row.",
+        "fr": "Dessine un triangle de 6 lignes avec +, en commençant par un et en ajoutant un par ligne.",
+        "expected": "+\n++\n+++\n++++\n+++++\n++++++"
+      },
+      {
+        "en": "Draw a triangle of 7 rows using +, starting with one and adding one per row.",
+        "fr": "Dessine un triangle de 7 lignes avec +, en commençant par un et en ajoutant un par ligne.",
+        "expected": "+\n++\n+++\n++++\n+++++\n++++++\n+++++++"
+      },
+      {
+        "en": "Draw a triangle of 8 rows using +, starting with one and adding one per row.",
+        "fr": "Dessine un triangle de 8 lignes avec +, en commençant par un et en ajoutant un par ligne.",
+        "expected": "+\n++\n+++\n++++\n+++++\n++++++\n+++++++\n++++++++"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "after": 155,
+    "questions": [
+      {
+        "en": "Draw a rectangle 6 characters wide and 4 rows tall with # edges and dots inside.",
+        "fr": "Dessine un rectangle de 6 caractères de large et 4 lignes de haut, avec des bords # et des points à l’intérieur.",
+        "expected": "######\n#....#\n#....#\n######"
+      },
+      {
+        "en": "Draw a rectangle 6 characters wide and 5 rows tall with # edges and dots inside.",
+        "fr": "Dessine un rectangle de 6 caractères de large et 5 lignes de haut, avec des bords # et des points à l’intérieur.",
+        "expected": "######\n#....#\n#....#\n#....#\n######"
+      },
+      {
+        "en": "Draw a rectangle 6 characters wide and 6 rows tall with # edges and dots inside.",
+        "fr": "Dessine un rectangle de 6 caractères de large et 6 lignes de haut, avec des bords # et des points à l’intérieur.",
+        "expected": "######\n#....#\n#....#\n#....#\n#....#\n######"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "after": 160,
+    "questions": [
+      {
+        "en": "Draw a rectangle 6 characters wide and 5 rows tall with # edges and dots inside.",
+        "fr": "Dessine un rectangle de 6 caractères de large et 5 lignes de haut, avec des bords # et des points à l’intérieur.",
+        "expected": "######\n#....#\n#....#\n#....#\n######"
+      },
+      {
+        "en": "Draw a rectangle 6 characters wide and 6 rows tall with # edges and dots inside.",
+        "fr": "Dessine un rectangle de 6 caractères de large et 6 lignes de haut, avec des bords # et des points à l’intérieur.",
+        "expected": "######\n#....#\n#....#\n#....#\n#....#\n######"
+      },
+      {
+        "en": "Draw a rectangle 6 characters wide and 7 rows tall with # edges and dots inside.",
+        "fr": "Dessine un rectangle de 6 caractères de large et 7 lignes de haut, avec des bords # et des points à l’intérieur.",
+        "expected": "######\n#....#\n#....#\n#....#\n#....#\n#....#\n######"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "after": 165,
+    "questions": [
+      {
+        "en": "A player has 15 health and takes 2 damage twice. Print remaining health, never below zero.",
+        "fr": "Un joueur a 15 points de vie et subit deux fois 2 dégâts. Affiche les points restants, jamais sous zéro.",
+        "expected": "11"
+      },
+      {
+        "en": "A player has 15 health and takes 3 damage twice. Print remaining health, never below zero.",
+        "fr": "Un joueur a 15 points de vie et subit deux fois 3 dégâts. Affiche les points restants, jamais sous zéro.",
+        "expected": "9"
+      },
+      {
+        "en": "A player has 15 health and takes 4 damage twice. Print remaining health, never below zero.",
+        "fr": "Un joueur a 15 points de vie et subit deux fois 4 dégâts. Affiche les points restants, jamais sous zéro.",
+        "expected": "7"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "after": 170,
+    "questions": [
+      {
+        "en": "A player has 15 health and takes 7 damage twice. Print remaining health, never below zero.",
+        "fr": "Un joueur a 15 points de vie et subit deux fois 7 dégâts. Affiche les points restants, jamais sous zéro.",
+        "expected": "1"
+      },
+      {
+        "en": "A player has 15 health and takes 8 damage twice. Print remaining health, never below zero.",
+        "fr": "Un joueur a 15 points de vie et subit deux fois 8 dégâts. Affiche les points restants, jamais sous zéro.",
+        "expected": "0"
+      },
+      {
+        "en": "A player has 15 health and takes 9 damage twice. Print remaining health, never below zero.",
+        "fr": "Un joueur a 15 points de vie et subit deux fois 9 dégâts. Affiche les points restants, jamais sous zéro.",
+        "expected": "0"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "after": 175,
+    "questions": [
+      {
+        "en": "Calculate and print 114 times 2 plus 7.",
+        "fr": "Calcule et affiche 114 fois 2 plus 7.",
+        "expected": "235"
+      },
+      {
+        "en": "Calculate and print 115 times 3 plus 7.",
+        "fr": "Calcule et affiche 115 fois 3 plus 7.",
+        "expected": "352"
+      },
+      {
+        "en": "Calculate and print 116 times 4 plus 7.",
+        "fr": "Calcule et affiche 116 fois 4 plus 7.",
+        "expected": "471"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "after": 180,
+    "questions": [
+      {
+        "en": "Calculate and print 117 times 2 plus 7.",
+        "fr": "Calcule et affiche 117 fois 2 plus 7.",
+        "expected": "241"
+      },
+      {
+        "en": "Calculate and print 118 times 3 plus 7.",
+        "fr": "Calcule et affiche 118 fois 3 plus 7.",
+        "expected": "361"
+      },
+      {
+        "en": "Calculate and print 119 times 4 plus 7.",
+        "fr": "Calcule et affiche 119 fois 4 plus 7.",
+        "expected": "483"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "after": 185,
+    "questions": [
+      {
+        "en": "Save 6 units weekly for 4 weeks. Print the running total each week.",
+        "fr": "Épargne 6 unités par semaine pendant 4 semaines. Affiche le total chaque semaine.",
+        "expected": "6\n12\n18\n24"
+      },
+      {
+        "en": "Save 7 units weekly for 4 weeks. Print the running total each week.",
+        "fr": "Épargne 7 unités par semaine pendant 4 semaines. Affiche le total chaque semaine.",
+        "expected": "7\n14\n21\n28"
+      },
+      {
+        "en": "Save 8 units weekly for 4 weeks. Print the running total each week.",
+        "fr": "Épargne 8 unités par semaine pendant 4 semaines. Affiche le total chaque semaine.",
+        "expected": "8\n16\n24\n32"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "after": 190,
+    "questions": [
+      {
+        "en": "Save 6 units weekly for 5 weeks. Print the running total each week.",
+        "fr": "Épargne 6 unités par semaine pendant 5 semaines. Affiche le total chaque semaine.",
+        "expected": "6\n12\n18\n24\n30"
+      },
+      {
+        "en": "Save 7 units weekly for 5 weeks. Print the running total each week.",
+        "fr": "Épargne 7 unités par semaine pendant 5 semaines. Affiche le total chaque semaine.",
+        "expected": "7\n14\n21\n28\n35"
+      },
+      {
+        "en": "Save 8 units weekly for 5 weeks. Print the running total each week.",
+        "fr": "Épargne 8 unités par semaine pendant 5 semaines. Affiche le total chaque semaine.",
+        "expected": "8\n16\n24\n32\n40"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "after": 195,
+    "questions": [
+      {
+        "en": "For temperatures 126, 20 and 25, print minimum, maximum and rounded average on separate lines.",
+        "fr": "Pour les températures 126, 20 et 25, affiche le minimum, le maximum et la moyenne arrondie sur des lignes séparées.",
+        "expected": "20\n126\n57"
+      },
+      {
+        "en": "For temperatures 127, 20 and 25, print minimum, maximum and rounded average on separate lines.",
+        "fr": "Pour les températures 127, 20 et 25, affiche le minimum, le maximum et la moyenne arrondie sur des lignes séparées.",
+        "expected": "20\n127\n57"
+      },
+      {
+        "en": "For temperatures 128, 20 and 25, print minimum, maximum and rounded average on separate lines.",
+        "fr": "Pour les températures 128, 20 et 25, affiche le minimum, le maximum et la moyenne arrondie sur des lignes séparées.",
+        "expected": "20\n128\n58"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "after": 200,
+    "questions": [
+      {
+        "en": "For temperatures 129, 20 and 25, print minimum, maximum and rounded average on separate lines.",
+        "fr": "Pour les températures 129, 20 et 25, affiche le minimum, le maximum et la moyenne arrondie sur des lignes séparées.",
+        "expected": "20\n129\n58"
+      },
+      {
+        "en": "For temperatures 130, 20 and 25, print minimum, maximum and rounded average on separate lines.",
+        "fr": "Pour les températures 130, 20 et 25, affiche le minimum, le maximum et la moyenne arrondie sur des lignes séparées.",
+        "expected": "20\n130\n58"
+      },
+      {
+        "en": "For temperatures 131, 20 and 25, print minimum, maximum and rounded average on separate lines.",
+        "fr": "Pour les températures 131, 20 et 25, affiche le minimum, le maximum et la moyenne arrondie sur des lignes séparées.",
+        "expected": "20\n131\n59"
+      }
+    ]
+  }
+]
