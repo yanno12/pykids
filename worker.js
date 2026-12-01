@@ -1,4 +1,0 @@
-let ready, busy=false;
-const base='https://cdn.jsdelivr.net/pyodide/v0.27.7/full/';
-function init(){if(!ready){ready=Promise.resolve().then(()=>{importScripts(base+'pyodide.js');return loadPyodide({indexURL:base})}).catch(e=>{ready=null;throw e})}return ready}
-self.onmessage=async({data})=>{if(data.type==='warm'){try{await init();self.postMessage({type:'ready'})}catch(e){self.postMessage({type:'warm-error',error:String(e)})}return}if(busy)return;busy=true;let out='',last=0,globals;try{const py=await init();self.postMessage({type:'ready'});const append=s=>{out=(out+s+'\n').slice(0,10000);const now=Date.now();if(now-last>60){last=now;self.postMessage({type:'stream',out})}};py.setStdout({batched:append});py.setStderr({batched:append});globals=py.toPy({});await py.runPythonAsync(data.code,{globals});self.postMessage({out:out.trimEnd()})}catch(e){self.postMessage({error:String(e).slice(0,2000)})}finally{if(globals)globals.destroy();busy=false}};
