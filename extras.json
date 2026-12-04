@@ -1,0 +1,506 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "before": 1,
+      "en": "Printing and arithmetic",
+      "fr": "Affichage et calcul",
+      "te": "print() displays text or a number. Put text inside quotes; arithmetic expressions do not need quotes.",
+      "tf": "print() affiche du texte ou un nombre. Mets le texte entre guillemets ; les calculs n\u2019en ont pas besoin.",
+      "code": "print(\"Hello!\")"
+    },
+    {
+      "id": 2,
+      "before": 11,
+      "en": "Numbers and variables",
+      "fr": "Nombres et variables",
+      "te": "A variable stores a value. Use = to assign it and print() to display it.",
+      "tf": "Une variable conserve une valeur. Utilise = pour lui donner une valeur et print() pour l\u2019afficher.",
+      "code": "age = 8\nprint(age)"
+    },
+    {
+      "id": 3,
+      "before": 21,
+      "en": "Repetition",
+      "fr": "R\u00e9p\u00e9tition",
+      "te": "A for loop repeats indented instructions. range(3) repeats three times.",
+      "tf": "Une boucle for r\u00e9p\u00e8te les instructions indent\u00e9es. range(3) r\u00e9p\u00e8te trois fois.",
+      "code": "for i in range(3):\n    print(i)"
+    },
+    {
+      "id": 4,
+      "before": 31,
+      "en": "Decisions and collections",
+      "fr": "D\u00e9cisions et collections",
+      "te": "if tests a condition. A list groups values in order; index 0 selects the first item.",
+      "tf": "if teste une condition. Une liste regroupe des valeurs dans l\u2019ordre ; l\u2019indice 0 s\u00e9lectionne le premier \u00e9l\u00e9ment.",
+      "code": "if 4 > 2:\n    print(\"Yes\")"
+    },
+    {
+      "id": 5,
+      "before": 41,
+      "en": "Functions and patterns",
+      "fr": "Fonctions et motifs",
+      "te": "def defines reusable instructions. Call a function by writing its name followed by parentheses.",
+      "tf": "def d\u00e9finit des instructions r\u00e9utilisables. Appelle une fonction avec son nom suivi de parenth\u00e8ses.",
+      "code": "def hello():\n    print(\"Hi\")\nhello()"
+    },
+    {
+      "id": 6,
+      "before": 51,
+      "en": "Text repetition",
+      "fr": "R\u00e9p\u00e9tition de texte",
+      "te": "Multiplying a string by an integer repeats its characters.",
+      "tf": "Multiplier une cha\u00eene par un entier r\u00e9p\u00e8te ses caract\u00e8res.",
+      "code": "print(\"*\" * 4)"
+    },
+    {
+      "id": 7,
+      "before": 61,
+      "en": "Arithmetic expressions",
+      "fr": "Expressions arithm\u00e9tiques",
+      "te": "Multiplication happens before addition unless parentheses change the order.",
+      "tf": "La multiplication pr\u00e9c\u00e8de l\u2019addition sauf si des parenth\u00e8ses changent l\u2019ordre.",
+      "code": "print(3 * 4 + 2)"
+    },
+    {
+      "id": 8,
+      "before": 71,
+      "en": "Building strings",
+      "fr": "Construction de cha\u00eenes",
+      "te": "Use + to join strings and * to repeat them.",
+      "tf": "Utilise + pour joindre des cha\u00eenes et * pour les r\u00e9p\u00e9ter.",
+      "code": "print(\"Pip\" + \"!\" * 3)"
+    },
+    {
+      "id": 9,
+      "before": 81,
+      "en": "Counting with steps",
+      "fr": "Compter par pas",
+      "te": "range(start, stop, step) counts by a chosen step and excludes stop.",
+      "tf": "range(d\u00e9but, fin, pas) compte par un pas choisi et exclut la fin.",
+      "code": "for i in range(2, 11, 2):\n    print(i)"
+    },
+    {
+      "id": 10,
+      "before": 91,
+      "en": "Conditional branches",
+      "fr": "Branches conditionnelles",
+      "te": "if runs when a condition is true; else runs otherwise.",
+      "tf": "if s\u2019ex\u00e9cute si une condition est vraie ; sinon else s\u2019ex\u00e9cute.",
+      "code": "coins = 6\nif coins >= 5:\n    print(\"Open\")\nelse:\n    print(\"Closed\")"
+    },
+    {
+      "id": 11,
+      "before": 101,
+      "en": "List totals",
+      "fr": "Totaux de listes",
+      "te": "sum() adds the numbers in a list. len() counts its items.",
+      "tf": "sum() additionne les nombres d\u2019une liste. len() compte ses \u00e9l\u00e9ments.",
+      "code": "print(sum([2, 4, 6]))"
+    },
+    {
+      "id": 12,
+      "before": 111,
+      "en": "Dictionaries",
+      "fr": "Dictionnaires",
+      "te": "A dictionary maps keys to values. Use square brackets and a key to retrieve a value.",
+      "tf": "Un dictionnaire associe des cl\u00e9s \u00e0 des valeurs. Utilise des crochets et une cl\u00e9 pour lire une valeur.",
+      "code": "stock = {\"apples\": 4}\nprint(stock[\"apples\"])"
+    },
+    {
+      "id": 13,
+      "before": 121,
+      "en": "Returning values",
+      "fr": "Valeurs de retour",
+      "te": "return sends a result back from a function. Parameters receive inputs.",
+      "tf": "return renvoie un r\u00e9sultat depuis une fonction. Les param\u00e8tres re\u00e7oivent les entr\u00e9es.",
+      "code": "def double(x):\n    return x * 2\nprint(double(4))"
+    },
+    {
+      "id": 14,
+      "before": 131,
+      "en": "Debugging loops",
+      "fr": "D\u00e9bogage des boucles",
+      "te": "Check indentation and range endpoints when a loop produces unexpected results.",
+      "tf": "V\u00e9rifie l\u2019indentation et les bornes de range si une boucle donne un r\u00e9sultat inattendu.",
+      "code": "for i in range(1, 6):\n    print(i)"
+    },
+    {
+      "id": 15,
+      "before": 141,
+      "en": "Text pixel art",
+      "fr": "Pixel art textuel",
+      "te": "Repeat characters inside a loop to draw rows of different widths.",
+      "tf": "R\u00e9p\u00e8te des caract\u00e8res dans une boucle pour dessiner des lignes de diff\u00e9rentes largeurs.",
+      "code": "for i in range(1, 5):\n    print(\"#\" * i)"
+    },
+    {
+      "id": 16,
+      "before": 151,
+      "en": "Frames and borders",
+      "fr": "Cadres et bordures",
+      "te": "Combine fixed top and bottom rows with repeated middle rows to make a frame.",
+      "tf": "Combine des lignes fixes en haut et en bas avec des lignes centrales r\u00e9p\u00e9t\u00e9es pour cr\u00e9er un cadre.",
+      "code": "print(\"#####\")\nfor i in range(3):\n    print(\"#...#\")\nprint(\"#####\")"
+    },
+    {
+      "id": 17,
+      "before": 161,
+      "en": "Game health",
+      "fr": "Sant\u00e9 dans un jeu",
+      "te": "max(0, health - damage) prevents health from falling below zero.",
+      "tf": "max(0, health - damage) emp\u00eache la sant\u00e9 de descendre sous z\u00e9ro.",
+      "code": "health = 10\nprint(max(0, health - 3))"
+    },
+    {
+      "id": 18,
+      "before": 171,
+      "en": "Game scoring",
+      "fr": "Scores de jeu",
+      "te": "A score can combine points from coins and bonuses using arithmetic.",
+      "tf": "Un score peut combiner les points des pi\u00e8ces et les bonus avec des calculs.",
+      "code": "coins = 4\nprint(coins * 10 + 25)"
+    },
+    {
+      "id": 19,
+      "before": 181,
+      "en": "Savings over time",
+      "fr": "\u00c9pargne au fil du temps",
+      "te": "Use += to add an amount to a running total inside a loop.",
+      "tf": "Utilise += pour ajouter un montant \u00e0 un total dans une boucle.",
+      "code": "total = 0\nfor week in range(3):\n    total += 5\n    print(total)"
+    },
+    {
+      "id": 20,
+      "before": 191,
+      "en": "Data summaries",
+      "fr": "R\u00e9sum\u00e9s de donn\u00e9es",
+      "te": "min() and max() find extremes. Divide sum() by len() to find the average.",
+      "tf": "min() et max() trouvent les extr\u00eames. Divise sum() par len() pour obtenir la moyenne.",
+      "code": "temps = [12, 20, 25]\nprint(round(sum(temps)/len(temps)))"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "after": 5,
+      "en": "Welcome card",
+      "fr": "Carte de bienvenue",
+      "te": "Print three lines welcoming a friend.",
+      "tf": "Affiche trois lignes pour accueillir un ami."
+    },
+    {
+      "id": 2,
+      "after": 10,
+      "en": "Snack calculator",
+      "fr": "Calculateur de go\u00fbter",
+      "te": "Print the total cost of three snacks.",
+      "tf": "Affiche le prix total de trois go\u00fbters."
+    },
+    {
+      "id": 3,
+      "after": 15,
+      "en": "Math poster",
+      "fr": "Affiche de calcul",
+      "te": "Display three different calculations.",
+      "tf": "Affiche trois calculs diff\u00e9rents."
+    },
+    {
+      "id": 4,
+      "after": 20,
+      "en": "Character card",
+      "fr": "Fiche de personnage",
+      "te": "Store a name and age, then display them.",
+      "tf": "Stocke un nom et un \u00e2ge puis affiche-les."
+    },
+    {
+      "id": 5,
+      "after": 25,
+      "en": "Cheer squad",
+      "fr": "\u00c9quipe de supporters",
+      "te": "Repeat a cheer five times.",
+      "tf": "R\u00e9p\u00e8te un encouragement cinq fois."
+    },
+    {
+      "id": 6,
+      "after": 30,
+      "en": "Number parade",
+      "fr": "D\u00e9fil\u00e9 de nombres",
+      "te": "Print the numbers 1 through 10.",
+      "tf": "Affiche les nombres de 1 \u00e0 10."
+    },
+    {
+      "id": 7,
+      "after": 35,
+      "en": "Ticket booth",
+      "fr": "Billetterie",
+      "te": "Choose a message based on a ticket price.",
+      "tf": "Choisis un message selon le prix du billet."
+    },
+    {
+      "id": 8,
+      "after": 40,
+      "en": "Animal collection",
+      "fr": "Collection animale",
+      "te": "Create a list of animals and display its first and last items.",
+      "tf": "Cr\u00e9e une liste d\u2019animaux et affiche le premier et le dernier."
+    },
+    {
+      "id": 9,
+      "after": 45,
+      "en": "Greeting machine",
+      "fr": "Machine \u00e0 salutations",
+      "te": "Define a function that prints a greeting and call it twice.",
+      "tf": "D\u00e9finis une fonction qui affiche un salut et appelle-la deux fois."
+    },
+    {
+      "id": 10,
+      "after": 50,
+      "en": "Star staircase",
+      "fr": "Escalier \u00e9toil\u00e9",
+      "te": "Print a staircase of five rows of stars.",
+      "tf": "Affiche un escalier de cinq lignes d\u2019\u00e9toiles."
+    },
+    {
+      "id": 11,
+      "after": 55,
+      "en": "Robot trail",
+      "fr": "Piste du robot",
+      "te": "Draw a trail of eight arrows using text repetition.",
+      "tf": "Dessine une piste de huit fl\u00e8ches en r\u00e9p\u00e9tant du texte."
+    },
+    {
+      "id": 12,
+      "after": 60,
+      "en": "Decorated banner",
+      "fr": "Banni\u00e8re d\u00e9cor\u00e9e",
+      "te": "Print a name between two decorative borders.",
+      "tf": "Affiche un nom entre deux bordures d\u00e9coratives."
+    },
+    {
+      "id": 13,
+      "after": 65,
+      "en": "Fruit shop",
+      "fr": "Marchand de fruits",
+      "te": "Calculate the cost of four baskets and a delivery fee.",
+      "tf": "Calcule le prix de quatre paniers et des frais de livraison."
+    },
+    {
+      "id": 14,
+      "after": 70,
+      "en": "Party planner",
+      "fr": "Organisation de f\u00eate",
+      "te": "Calculate snacks for six guests plus two extra snacks.",
+      "tf": "Calcule les go\u00fbters pour six invit\u00e9s plus deux suppl\u00e9mentaires."
+    },
+    {
+      "id": 15,
+      "after": 75,
+      "en": "Hero badge",
+      "fr": "Badge de h\u00e9ros",
+      "te": "Create a hero name with a decorative suffix.",
+      "tf": "Cr\u00e9e un nom de h\u00e9ros avec une d\u00e9coration \u00e0 la fin."
+    },
+    {
+      "id": 16,
+      "after": 80,
+      "en": "Story title",
+      "fr": "Titre de r\u00e9cit",
+      "te": "Join two words and decorate the title.",
+      "tf": "Joins deux mots et d\u00e9core le titre."
+    },
+    {
+      "id": 17,
+      "after": 85,
+      "en": "Even number race",
+      "fr": "Course des nombres pairs",
+      "te": "Display even numbers from 2 to 20.",
+      "tf": "Affiche les nombres pairs de 2 \u00e0 20."
+    },
+    {
+      "id": 18,
+      "after": 90,
+      "en": "Skip counting",
+      "fr": "Comptage par bonds",
+      "te": "Count by fives from 5 to 50.",
+      "tf": "Compte de cinq en cinq de 5 \u00e0 50."
+    },
+    {
+      "id": 19,
+      "after": 95,
+      "en": "Castle gate",
+      "fr": "Porte du ch\u00e2teau",
+      "te": "Open a gate only if a player has enough coins.",
+      "tf": "Ouvre une porte seulement si le joueur a assez de pi\u00e8ces."
+    },
+    {
+      "id": 20,
+      "after": 100,
+      "en": "Reward shop",
+      "fr": "Boutique de r\u00e9compenses",
+      "te": "Display whether a player can afford a prize.",
+      "tf": "Affiche si un joueur peut acheter un prix."
+    },
+    {
+      "id": 21,
+      "after": 105,
+      "en": "Pocket money",
+      "fr": "Argent de poche",
+      "te": "Add five daily savings amounts.",
+      "tf": "Additionne cinq montants \u00e9conomis\u00e9s chaque jour."
+    },
+    {
+      "id": 22,
+      "after": 110,
+      "en": "Team points",
+      "fr": "Points d\u2019\u00e9quipe",
+      "te": "Add scores from three rounds.",
+      "tf": "Additionne les scores de trois manches."
+    },
+    {
+      "id": 23,
+      "after": 115,
+      "en": "Toy inventory",
+      "fr": "Inventaire de jouets",
+      "te": "Store quantities for three toys and display one.",
+      "tf": "Stocke les quantit\u00e9s de trois jouets et affiche-en une."
+    },
+    {
+      "id": 24,
+      "after": 120,
+      "en": "Pet supplies",
+      "fr": "Accessoires pour animaux",
+      "te": "Store food and toy quantities in a dictionary and display both.",
+      "tf": "Stocke les quantit\u00e9s de nourriture et de jouets dans un dictionnaire et affiche-les."
+    },
+    {
+      "id": 25,
+      "after": 125,
+      "en": "Triple machine",
+      "fr": "Machine \u00e0 tripler",
+      "te": "Write a function that triples a number.",
+      "tf": "\u00c9cris une fonction qui triple un nombre."
+    },
+    {
+      "id": 26,
+      "after": 130,
+      "en": "Price helper",
+      "fr": "Assistant de prix",
+      "te": "Write a function that doubles a price and call it twice.",
+      "tf": "\u00c9cris une fonction qui double un prix et appelle-la deux fois."
+    },
+    {
+      "id": 27,
+      "after": 135,
+      "en": "Countdown",
+      "fr": "Compte \u00e0 rebours",
+      "te": "Print 5 down to 1, then a launch message.",
+      "tf": "Affiche de 5 \u00e0 1 puis un message de lancement."
+    },
+    {
+      "id": 28,
+      "after": 140,
+      "en": "Number checker",
+      "fr": "V\u00e9rificateur de nombres",
+      "te": "Print exactly seven consecutive numbers starting at 1.",
+      "tf": "Affiche exactement sept nombres cons\u00e9cutifs \u00e0 partir de 1."
+    },
+    {
+      "id": 29,
+      "after": 145,
+      "en": "Mountain",
+      "fr": "Montagne",
+      "te": "Draw a six-row mountain using repeated symbols.",
+      "tf": "Dessine une montagne de six lignes avec des symboles r\u00e9p\u00e9t\u00e9s."
+    },
+    {
+      "id": 30,
+      "after": 150,
+      "en": "Upside-down triangle",
+      "fr": "Triangle invers\u00e9",
+      "te": "Draw rows that shrink from six symbols to one.",
+      "tf": "Dessine des lignes qui diminuent de six symboles \u00e0 un."
+    },
+    {
+      "id": 31,
+      "after": 155,
+      "en": "Window",
+      "fr": "Fen\u00eatre",
+      "te": "Draw a window with four middle rows.",
+      "tf": "Dessine une fen\u00eatre avec quatre lignes centrales."
+    },
+    {
+      "id": 32,
+      "after": 160,
+      "en": "Robot face",
+      "fr": "Visage de robot",
+      "te": "Draw a face inside a text border.",
+      "tf": "Dessine un visage dans une bordure de texte."
+    },
+    {
+      "id": 33,
+      "after": 165,
+      "en": "Shield battle",
+      "fr": "Combat de boucliers",
+      "te": "Simulate three hits and display remaining health.",
+      "tf": "Simule trois coups et affiche la sant\u00e9 restante."
+    },
+    {
+      "id": 34,
+      "after": 170,
+      "en": "Healing station",
+      "fr": "Station de soins",
+      "te": "Start with low health, add healing and display the result.",
+      "tf": "Commence avec peu de sant\u00e9, ajoute des soins et affiche le r\u00e9sultat."
+    },
+    {
+      "id": 35,
+      "after": 175,
+      "en": "Coin collector",
+      "fr": "Collecteur de pi\u00e8ces",
+      "te": "Calculate points for seven coins and a bonus.",
+      "tf": "Calcule les points de sept pi\u00e8ces et un bonus."
+    },
+    {
+      "id": 36,
+      "after": 180,
+      "en": "Arcade scoreboard",
+      "fr": "Tableau de scores",
+      "te": "Calculate and display two players\u2019 scores.",
+      "tf": "Calcule et affiche les scores de deux joueurs."
+    },
+    {
+      "id": 37,
+      "after": 185,
+      "en": "Savings jar",
+      "fr": "Tirelire",
+      "te": "Show savings of 3 coins per week for five weeks.",
+      "tf": "Affiche une \u00e9pargne de 3 pi\u00e8ces par semaine pendant cinq semaines."
+    },
+    {
+      "id": 38,
+      "after": 190,
+      "en": "Holiday fund",
+      "fr": "Cagnotte de vacances",
+      "te": "Track eight weekly deposits and print the final total.",
+      "tf": "Suis huit d\u00e9p\u00f4ts hebdomadaires et affiche le total final."
+    },
+    {
+      "id": 39,
+      "after": 195,
+      "en": "Weather reporter",
+      "fr": "Bulletin m\u00e9t\u00e9o",
+      "te": "Display the lowest and highest of five temperatures.",
+      "tf": "Affiche la plus basse et la plus haute de cinq temp\u00e9ratures."
+    },
+    {
+      "id": 40,
+      "after": 200,
+      "en": "Score report",
+      "fr": "Rapport de scores",
+      "te": "Display the minimum, maximum and average of five scores.",
+      "tf": "Affiche le minimum, le maximum et la moyenne de cinq scores."
+    }
+  ]
+}
