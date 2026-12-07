@@ -1,1 +1,1 @@
-export const config = {url:'https://voiszgooqqxtsilsuzxz.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml4aWpha2xjaGJpanF3bmNmc29kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYwNTcxNDcsImV4cCI6MjExMTYzMzE0N30.HhDEa3WaSZVszG33WmivOSJVRH5N-qgrHKU1iVb1mEs'}; // Supabase project URL and public publishable/anon key only
+export const config = {url:'https://voiszgooqqxtsilsuzxz.supabase.co',key:'sb_publishable_t4sUjp_z9ZXpTqj4gnlfnw_wqS_JOsG'}; // Supabase project URL and public publishable/anon key only
